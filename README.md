@@ -58,15 +58,26 @@ Nairobi, Kenya 🇰🇪 &nbsp;•&nbsp; Bachelor of IT, KCA University &nbsp;•
 
 **#1 — Royal Trump Enterprises Analytics Suite**
 What: Cleaned and categorized months of handwritten and raw transaction records into 17 service categories
-Result: Built full P&L statements, revenue analysis, forecasting models, and credit/debt tracking
+Result: Built full P&L (Profit & Loss) statements, revenue analysis, forecasting models, and credit/debt tracking
 Impact: Gave a small business owner real visibility into cash flow and customer credit for the first time
 
 **#2 — Multi-Tab Business Dashboard (React + Chart.js)**
 What: Interactive dashboard covering overview, revenue, expenses, credit, forecast, and alerts
-Result: Live KPI tracking tailored to a Monday–Saturday operating schedule
+Result: Live KPI (Key Performance Indicator) tracking tailored to a Monday–Saturday operating schedule
 Includes: Chart.js visualizations, alert flags, and forecast modeling
 
-**#3 — Multi-Tenant SaaS Business Platform (In Progress)**
+**#3 — Global Mart Sales Performance Analysis (Power BI)**
+What: 5-page Power BI report analyzing Global Mart's sales, product, regional, and customer performance
+Pages: Sales Overview, Product Analysis, Regional Analysis, Customer Analysis, Executive Analysis
+Metrics: Total Sales, Total Profit, Profit Margin %, Order Count, Average Discount, Slow-Moving Product Sales, Late Shipments, Year-over-Year comparisons
+Includes: Decomposition tree for root-cause drill-down, geographic sales mapping, and category/sub-category breakdowns
+
+**#4 — Superstore Sales Dashboard (Tableau)**
+What: Interactive Tableau dashboard combining three linked visualizations — Profits by Sub-Category (bar chart), Sales by Regional Manager (map view), and Quarterly Sales by Region (time series)
+Includes: Cross-filtering actions so selecting a sub-category, regional manager, or quarter updates all three views at once
+🔗 [View on Tableau Public](https://public.tableau.com/app/profile/doreen.wathimu/viz/learn-wb-07-22-25-DW/SuperStoreSalesDashboard)
+
+**#5 — Multi-Tenant SaaS Business Platform (In Progress)**
 What: Odoo-inspired business management platform, with Royal Trump Enterprises as the flagship tenant
 Stack: Next.js App Router, Clerk, Prisma, React Flow, Liveblocks (real-time multiplayer collaboration)
 Focus: Multi-tenant architecture, live canvas collaboration, and workspace/membership modeling
