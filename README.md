@@ -26,7 +26,7 @@ I'm a data analyst who likes the messy part: handwritten sales logs, half-filled
 - 🏪 Turned a small business's **raw daily sales log into a live Excel BI dashboard**, giving the owner a clear view of revenue by service for the first time
 - 🤖 Built a **job-category classifier for the Kenyan job market** (9,919 postings, 23 categories), deployed as a Streamlit app
 - 📈 Showed that **S&P 500 volatility can be forecast even though direction can't**, and deployed the model as an interactive what-if tool
-- 🎓 Bachelor of IT (KCA University) • Data Science Bootcamp (Moringa School)
+- 🎓 **MSc Aviation Management** (University College Birmingham, in progress) • Bachelor of IT (KCA University) • Data Science Bootcamp (Moringa School)
 
 ---
 
@@ -109,7 +109,8 @@ I always compare a model with a simple baseline. Sometimes the simple one wins, 
 ### 🌱 Currently
 
 - 🏗️ Building a **multi-tenant business platform** (Next.js, Clerk, Prisma, Liveblocks) with Royal Trump Enterprises as the first tenant
-- 📚 Learning **NLP and time-series forecasting**, and applying data science to **aviation**
+- ✈️ Studying for an **MSc in Aviation Management** and applying data science to aviation: airline strategy, market analysis and safety risk
+- 📚 Learning **NLP and time-series forecasting**
 
 ---
 
