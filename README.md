@@ -1,130 +1,118 @@
-<h1 align="center">Hi, I'm Doreen Wathimu Gitari 👋</h1>
-<h3 align="center">Data Analyst | Turning raw numbers into decisions that matter</h3>
+<h1 align="center">Hi, I'm Doreen Wathimu 👋</h1>
 
 <p align="center">
-Nairobi, Kenya 🇰🇪 &nbsp;•&nbsp; Bachelor of IT, KCA University &nbsp;•&nbsp; Data Science Bootcamp, Moringa School
+  <a href="https://love-reen.github.io/Doreen-portfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2E7D5B&center=true&vCenter=true&width=640&lines=Data+Analyst+%7C+Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Tableau;I+turn+messy+records+into+clear+decisions;Dashboards%2C+forecasts+and+machine+learning" alt="Data Analyst | Python, SQL, Power BI, Tableau" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://love-reen.github.io/Doreen-portfolio/"><img src="https://img.shields.io/badge/Portfolio-2E7D5B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/doreen-wathimu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:doreenwathimu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://public.tableau.com/app/profile/doreen.wathimu"><img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"></a>
+</p>
+
+<p align="center">
+  📍 Nairobi, Kenya &nbsp;•&nbsp; 🌍 Open to remote junior–mid <b>Data Analyst</b> roles worldwide
 </p>
 
 ---
 
-### 🌐 Connect With Me
+### 👩🏽‍💻 About me
 
-[GitHub](https://github.com/Love-Reen) • [LinkedIn](#) • [Email](#) • [Portfolio](#)
+I'm a data analyst who likes the messy part: handwritten sales logs, half-filled spreadsheets, raw transaction exports. I clean them up, find what matters, and turn it into dashboards and models that people actually use to make decisions.
 
----
-
-### ⚡ What I Deliver
-
-| DASHBOARDS BUILT | BUSINESS CATEGORIES ANALYZED | FORECASTING MODELS |
-|:---:|:---:|:---:|
-| ✅ Live & Interactive | ✅ 17 Service Lines | ✅ Revenue & Cash Flow |
-| Power BI / Excel / React | End-to-end P&L Tracking | Data-Driven Projections |
+- 🏪 Turned a small business's **raw daily sales log into a live Excel BI dashboard**, giving the owner a clear view of revenue by service for the first time
+- 🤖 Built a **job-category classifier for the Kenyan job market** (9,919 postings, 23 categories), deployed as a Streamlit app
+- 📈 Showed that **S&P 500 volatility can be forecast even though direction can't**, and deployed the model as an interactive what-if tool
+- 🎓 Bachelor of IT (KCA University) • Data Science Bootcamp (Moringa School)
 
 ---
 
-### 🎯 Analytics Expertise
+### 🚀 Try my work live
 
-| Business Analytics | Financial Analytics | Product & Ops |
+| | Project | What you can do |
+|:-:|---|---|
+| ✍️ | [**Digit reader**](https://love-reen.github.io/handwritten-digit-neural-network/demo/) | Draw a number and watch a neural network read it, layer by layer |
+| 📉 | [**S&P 500 volatility what-if**](https://love-reen.github.io/sp500-volatility-forecasting/demo/) | Add a crash or a rally and see tomorrow's risk forecast change |
+| ✈️ | [**Aviation risk dashboards**](https://public.tableau.com/app/profile/doreen.wathimu/viz/AviationRiskDashboard1byDoreenWathimu/AviationRiskAssessmentData-DrivenInsightsforStrategicProcument) | Explore which aircraft are the safest investment (Tableau) |
+| 🛒 | [**Superstore sales dashboard**](https://public.tableau.com/app/profile/doreen.wathimu/viz/learn-wb-07-22-25-DW/SuperStoreSalesDashboard) | Click a region or product and every chart updates (Tableau) |
+
+---
+
+### 🔥 Featured projects
+
+#### 🤖 Machine learning & forecasting
+
+| Project | Highlights | Tools |
 |---|---|---|
-| Revenue Analysis | P&L Statements | KPI Dashboards |
-| Credit / Debt Tracking | Forecasting Models | Process Automation |
-| Transaction Categorization | Cash Flow Analysis | Multi-Tenant Data Modeling |
-| Customer Records Digitization | Cost Analysis | Real-Time Reporting |
+| [**Job Market Analytics Platform**](https://github.com/Love-Reen/Data-Driven-Job-Market-Analytics-) <br><sub>team project</sub> | Classifies Kenyan job postings into 23 categories at **65% accuracy** (baseline 11%), with skill-demand and salary insights; Streamlit app | Python • NLP (TF-IDF) • XGBoost • Streamlit |
+| [**Handwritten Digit Neural Network**](https://github.com/Love-Reen/handwritten-digit-neural-network) | Reads unseen handwritten digits with **98.3% accuracy**; also shows where a simpler model beats a neural network | Keras • PyTorch • scikit-learn |
+| [**S&P 500 Volatility Forecasting**](https://github.com/Love-Reen/sp500-volatility-forecasting) | Ten years of daily data: direction **can't** be predicted, size of moves **can**. Bad news raises risk about **13× more** than good news | statsmodels • arch (GARCH/EGARCH) • LightGBM |
+
+#### 📊 Business intelligence & dashboards
+
+| Project | Highlights | Tools |
+|---|---|---|
+| [**Royal Trump Enterprises Sales Dashboard**](https://github.com/Love-Reen/Doreen-RoyalTrump_BusinessDashboard) | A cyber café's raw daily sales log rebuilt into an auto-updating BI system: automatic categorisation, KPI cards, revenue by service, day and month | Excel (lookups, pivot tables) |
+| [**Global Mart Sales Performance**](https://github.com/Love-Reen/global-mart-sales-analysis) | 5-page report on sales, products, regions and customers, with a decomposition tree for root-cause drill-down | Power BI • DAX |
+| [**Bloom & Glam Events Decor Analytics**](https://github.com/Love-Reen/deco-shop-analytics) | Interactive monthly P&L, product leaderboard and margin analysis for a decor shop (simulated data) | Python • HTML/JS |
+| [**Financial Insights Dashboard**](https://github.com/Love-Reen/Doreen-_Wathimu_-Financial_Dashboard) | Sales and profit by segment, country, product and month (2013–2014) | Excel • pivot tables |
+
+#### 🔍 Exploratory analysis
+
+| Project | Highlights | Tools |
+|---|---|---|
+| [**Aviation Risk Assessment**](https://github.com/Love-Reen/Aviation_Risk_Assessment_Analysis) | NTSB aviation incident records used to recommend the lowest-risk aircraft for a new airline division | Python • pandas • Tableau |
+| [**Car Sales Analysis**](https://github.com/Love-Reen/car-sales-analysis) | 157 models from 30 makers: what sells, and which brands hold their value best | Python • pandas • matplotlib |
+| [**IMDb Movie Analysis 2010–2023**](https://github.com/Love-Reen/Movie-Industry-Analysis-2010-2023) <br><sub>team project</sub> | Which genres, runtimes and strategies perform best with audiences | Python • pandas • seaborn |
 
 ---
 
-### 💻 Tech Stack
+### 🛠️ Tech stack
 
-**Languages & Query**
+**Analysis & ML**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+**Dashboards & reporting**<br>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**Data & Visualization Tools**
-
-![Excel](https://img.shields.io/badge/-Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/-Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/-Tableau-E97627?style=flat&logo=tableau&logoColor=white)
-
-**App & Platform Development**
-
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=black)
-
----
-
-### 🔥 Featured Projects
-
-**#1 — Royal Trump Enterprises Analytics Suite**
-What: Cleaned and categorized months of handwritten and raw transaction records into 17 service categories
-Result: Built full P&L (Profit & Loss) statements, revenue analysis, forecasting models, and credit/debt tracking
-Impact: Gave a small business owner real visibility into cash flow and customer credit for the first time
-
-**#2 — Multi-Tab Business Dashboard (React + Chart.js)**
-What: Interactive dashboard covering overview, revenue, expenses, credit, forecast, and alerts
-Result: Live KPI (Key Performance Indicator) tracking tailored to a Monday–Saturday operating schedule
-Includes: Chart.js visualizations, alert flags, and forecast modeling
-
-**#3 — Global Mart Sales Performance Analysis (Power BI)**
-What: 5-page Power BI report analyzing Global Mart's sales, product, regional, and customer performance
-Pages: Sales Overview, Product Analysis, Regional Analysis, Customer Analysis, Executive Analysis
-Metrics: Total Sales, Total Profit, Profit Margin %, Order Count, Average Discount, Slow-Moving Product Sales, Late Shipments, Year-over-Year comparisons
-Includes: Decomposition tree for root-cause drill-down, geographic sales mapping, and category/sub-category breakdowns
-
-**#4 — Superstore Sales Dashboard (Tableau)**
-What: Interactive Tableau dashboard combining three linked visualizations — Profits by Sub-Category (bar chart), Sales by Regional Manager (map view), and Quarterly Sales by Region (time series)
-Includes: Cross-filtering actions so selecting a sub-category, regional manager, or quarter updates all three views at once
-🔗 [View on Tableau Public](https://public.tableau.com/app/profile/doreen.wathimu/viz/learn-wb-07-22-25-DW/SuperStoreSalesDashboard)
-
-**#5 — Multi-Tenant SaaS Business Platform (In Progress)**
-What: Odoo-inspired business management platform, with Royal Trump Enterprises as the flagship tenant
-Stack: Next.js App Router, Clerk, Prisma, React Flow, Liveblocks (real-time multiplayer collaboration)
-Focus: Multi-tenant architecture, live canvas collaboration, and workspace/membership modeling
+**Web & apps**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### 🎓 Credentials & Education
-
-- Bachelor of IT — KCA University
-- Data Science Bootcamp — Moringa School
-- UCBELT Speaking Exam
-
----
-
-### 💡 How I Work
+### 🧭 How I work
 
 ```
-Understand the Business
-        ↓
-Clean & Structure the Data
-        ↓
-Find the Patterns
-        ↓
-Build the Model / Dashboard
-        ↓
-Turn Numbers into a Story
-        ↓
-Support the Decision
+Understand the business question  →  Clean & structure the data  →  Find the patterns
+        →  Build the dashboard or model  →  Test it honestly  →  Tell the story  →  Support the decision
 ```
 
----
-
-### 📊 GitHub Analytics
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Love-Reen&show_icons=true&theme=default" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Love-Reen&theme=default" height="165" alt="GitHub Streak" />
-</p>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Love-Reen&layout=compact&theme=default" height="165" alt="Top Languages" />
-</p>
+I always compare a model with a simple baseline. Sometimes the simple one wins, and I say so.
 
 ---
 
-### 📍 Location & Focus
+### 🌱 Currently
 
-Nairobi, Kenya • Open to remote junior–mid Data Analyst roles globally
-Currently building analytics tools and a multi-tenant SaaS platform for small business management
+- 🏗️ Building a **multi-tenant business platform** (Next.js, Clerk, Prisma, Liveblocks) with Royal Trump Enterprises as the first tenant
+- 📚 Learning **NLP and time-series forecasting**, and applying data science to **aviation**
 
-<p align="center"><i>Data Analyst • Builder • Turning messy records into clear decisions</i></p>
+---
+
+<p align="center">
+  <i>Let's turn your data into decisions.</i> 📬 <a href="mailto:doreenwathimu@gmail.com">doreenwathimu@gmail.com</a>
+</p>
