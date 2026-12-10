@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://love-reen.github.io/Doreen-portfolio/"><img src="https://img.shields.io/badge/Portfolio-2E7D5B?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/doreen-wathimu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:doreenwathimu@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:wathimugitari@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://public.tableau.com/app/profile/doreen.wathimu"><img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Public"></a>
 </p>
 
@@ -132,5 +132,5 @@ I always compare a model with a simple baseline. Sometimes the simple one wins, 
 ---
 
 <p align="center">
-  <i>Let's turn your data into decisions.</i> 📬 <a href="mailto:doreenwathimu@gmail.com">doreenwathimu@gmail.com</a>
+  <i>Let's turn your data into decisions.</i> 📬 <a href="mailto:wathimugitari@gmail.com">wathimugitari@gmail.com</a>
 </p>
