@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://love-reen.github.io/Doreen-portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2E7D5B&center=true&vCenter=true&width=640&lines=Data+Analyst+%7C+Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Tableau;I+turn+messy+records+into+clear+decisions;Dashboards%2C+forecasts+and+machine+learning" alt="Data Analyst | Python, SQL, Power BI, Tableau" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2E7D5B&center=true&vCenter=true&width=640&lines=Data+Analyst+%7C+Python+%E2%80%A2+SQL+%E2%80%A2+Power+BI+%E2%80%A2+Tableau;Aviation+specialist+%E2%80%A2+MSc+Aviation+Management;I+turn+messy+records+into+clear+decisions" alt="Data Analyst | Python, SQL, Power BI, Tableau" />
   </a>
 </p>
 
@@ -21,8 +21,9 @@
 
 ### 👩🏽‍💻 About me
 
-I'm a data analyst who likes the messy part: handwritten sales logs, half-filled spreadsheets, raw transaction exports. I clean them up, find what matters, and turn it into dashboards and models that people actually use to make decisions.
+I'm a data analyst who likes the messy part: handwritten sales logs, half-filled spreadsheets, raw transaction exports. I clean them up, find what matters, and turn it into dashboards and models that people actually use to make decisions. My specialism is **aviation**: I'm completing an MSc in Aviation Management and apply analytics to airline strategy, markets and safety. My other projects cover retail, finance, health and hiring data.
 
+- ✈️ Analysed **88,889 NTSB aviation accidents** to guide aircraft purchasing: flying in bad weather (IMC) makes an accident 3.6× more likely to be fatal
 - 🏪 Turned a small business's **raw daily sales log into an Excel BI dashboard**, giving the owner a clear view of revenue by service for the first time
 - 🤖 Built a **job-category classifier** on 9,919 job postings from 64 countries (23 categories, 65% accuracy vs an 11% baseline), deployed as a Streamlit app
 - 📈 Showed that **S&P 500 volatility can be forecast even though direction can't**, and deployed the model as an interactive what-if tool
@@ -43,6 +44,12 @@ I'm a data analyst who likes the messy part: handwritten sales logs, half-filled
 ---
 
 ### 🔥 Featured projects
+
+#### ✈️ Aviation
+
+| Project | Highlights | Tools |
+|---|---|---|
+| [**Aviation Risk Assessment**](https://github.com/Love-Reen/Aviation_Risk_Assessment_Analysis) | 88,889 NTSB accidents used to guide a new airline division's purchases: bad weather (IMC) makes an accident **3.6× more likely to be fatal**, and landing is the most common but least deadly phase | Python • pandas • Tableau |
 
 #### 🤖 Machine learning & forecasting
 
@@ -66,9 +73,17 @@ I'm a data analyst who likes the messy part: handwritten sales logs, half-filled
 
 | Project | Highlights | Tools |
 |---|---|---|
-| [**Aviation Risk Assessment**](https://github.com/Love-Reen/Aviation_Risk_Assessment_Analysis) | 88,889 NTSB accidents used to guide a new airline division's purchases: bad weather (IMC) makes an accident **3.6× more likely to be fatal**, and landing is the most common but least deadly phase | Python • pandas • Tableau |
+| [**Ames Housing Prices EDA**](https://github.com/Love-Reen/dsc-pandas-eda-lab) | 1,460 home sales: quality drives price (r = 0.79), and "average-condition" homes outsell "above-average" ones because they're newer (built 1998 vs 1957) | Python • pandas • seaborn |
 | [**Car Sales Analysis**](https://github.com/Love-Reen/car-sales-analysis) | 157 models from 30 makers: what sells, and which brands hold their value best | Python • pandas • matplotlib |
-| [**IMDb Movie Analysis 2010–2023**](https://github.com/Love-Reen/Movie-Industry-Analysis-2010-2023) <br><sub>team project</sub> | Which genres, runtimes and strategies perform best with audiences | Python • pandas • seaborn |
+| [**Movie Industry Analysis**](https://github.com/Love-Reen/Movie-Industry-Analysis-2010-2023) <br><sub>team project</sub> | IMDb ratings joined to box office for 2,712 films (2010–2018): Sci-Fi and Adventure average **\$280–300M** against \$38M for Drama, and audience reach (votes, r = 0.69) matters far more than rating | Python • SQL • pandas • scikit-learn |
+
+#### 🧪 Statistics, experiments & SQL
+
+| Project | Highlights | Tools |
+|---|---|---|
+| [**Health Trends Hypothesis Testing**](https://github.com/Love-Reen/dsc-hypothesis-testing-lab) | CDC survey of 33,747 adults: income is the strongest marker of poor health (~9 bad days a month in the lowest band vs 2.4 in the highest), and nicotine users are 1.6× as likely to be chronically sick | pandas • SciPy • statsmodels (ANOVA, t-test, χ²) |
+| [**Website A/B Test**](https://github.com/Love-Reen/dsc-website-ab-testing-lab) | New homepage lifted click-through from 28.0% to 31.0% (p = 0.004, 95% CI +0.75 to +5.25 pts), with a note on why a naive test overstates the evidence | pandas • statsmodels |
+| [**SQL Interview Prep**](https://github.com/Love-Reen/dsc-sql-interview-questions-quiz) | Keys, relationships, every JOIN type, `GROUP BY`/`HAVING` and join tables, each with a tested query | SQL • SQLite |
 
 ---
 
