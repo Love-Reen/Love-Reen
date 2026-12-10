@@ -23,8 +23,8 @@
 
 I'm a data analyst who likes the messy part: handwritten sales logs, half-filled spreadsheets, raw transaction exports. I clean them up, find what matters, and turn it into dashboards and models that people actually use to make decisions.
 
-- 🏪 Turned a small business's **raw daily sales log into a live Excel BI dashboard**, giving the owner a clear view of revenue by service for the first time
-- 🤖 Built a **job-category classifier for the Kenyan job market** (9,919 postings, 23 categories), deployed as a Streamlit app
+- 🏪 Turned a small business's **raw daily sales log into an Excel BI dashboard**, giving the owner a clear view of revenue by service for the first time
+- 🤖 Built a **job-category classifier** on 9,919 job postings from 64 countries (23 categories, 65% accuracy vs an 11% baseline), deployed as a Streamlit app
 - 📈 Showed that **S&P 500 volatility can be forecast even though direction can't**, and deployed the model as an interactive what-if tool
 - 🎓 **MSc Aviation Management** (University College Birmingham, in progress) • Bachelor of IT (KCA University) • Data Science Bootcamp (Moringa School)
 
@@ -34,6 +34,7 @@ I'm a data analyst who likes the messy part: handwritten sales logs, half-filled
 
 | | Project | What you can do |
 |:-:|---|---|
+| 💬 | [**Review complaint spotter**](https://love-reen.github.io/amazon-review-intelligence/demo/) | Type a product review and see whether the network flags it as a complaint, and which words drove that |
 | ✍️ | [**Digit reader**](https://love-reen.github.io/handwritten-digit-neural-network/demo/) | Draw a number and watch a neural network read it, layer by layer |
 | 📉 | [**S&P 500 volatility what-if**](https://love-reen.github.io/sp500-volatility-forecasting/demo/) | Add a crash or a rally and see tomorrow's risk forecast change |
 | ✈️ | [**Aviation risk dashboards**](https://public.tableau.com/app/profile/doreen.wathimu/viz/AviationRiskDashboard1byDoreenWathimu/AviationRiskAssessmentData-DrivenInsightsforStrategicProcument) | Explore which aircraft are the safest investment (Tableau) |
@@ -47,7 +48,8 @@ I'm a data analyst who likes the messy part: handwritten sales logs, half-filled
 
 | Project | Highlights | Tools |
 |---|---|---|
-| [**Job Market Analytics Platform**](https://github.com/Love-Reen/Data-Driven-Job-Market-Analytics-) <br><sub>team project</sub> | Classifies Kenyan job postings into 23 categories at **65% accuracy** (baseline 11%), with skill-demand and salary insights; Streamlit app | Python • NLP (TF-IDF) • XGBoost • Streamlit |
+| [**Job Market Analytics Platform**](https://github.com/Love-Reen/Data-Driven-Job-Market-Analytics-) <br><sub>team project</sub> | Classifies job postings from 64 countries into 23 categories at **65% accuracy** (baseline 11%), with skill-demand and salary insights; Streamlit app | Python • NLP (TF-IDF) • XGBoost • Streamlit |
+| [**Amazon Review Intelligence**](https://github.com/Love-Reen/amazon-review-intelligence) | NLP, time series and a neural network on 997 reviews: complaints are about failures and service, ratings rose 0.13★/year, and the model **catches 70% of complaints** (ROC AUC 0.83) | NLTK • VADER • NMF • Keras |
 | [**Handwritten Digit Neural Network**](https://github.com/Love-Reen/handwritten-digit-neural-network) | Reads unseen handwritten digits with **98.3% accuracy**; also shows where a simpler model beats a neural network | Keras • PyTorch • scikit-learn |
 | [**S&P 500 Volatility Forecasting**](https://github.com/Love-Reen/sp500-volatility-forecasting) | Ten years of daily data: direction **can't** be predicted, size of moves **can**. Bad news raises risk about **13× more** than good news | statsmodels • arch (GARCH/EGARCH) • LightGBM |
 
@@ -55,16 +57,16 @@ I'm a data analyst who likes the messy part: handwritten sales logs, half-filled
 
 | Project | Highlights | Tools |
 |---|---|---|
-| [**Royal Trump Enterprises Sales Dashboard**](https://github.com/Love-Reen/Doreen-RoyalTrump_BusinessDashboard) | A cyber café's raw daily sales log rebuilt into an auto-updating BI system: automatic categorisation, KPI cards, revenue by service, day and month | Excel (lookups, pivot tables) |
-| [**Global Mart Sales Performance**](https://github.com/Love-Reen/global-mart-sales-analysis) | 5-page report on sales, products, regions and customers, with a decomposition tree for root-cause drill-down | Power BI • DAX |
+| [**Royal Trump Enterprises Sales Dashboard**](https://github.com/Love-Reen/Doreen-RoyalTrump_BusinessDashboard) | A cyber café's raw daily sales log rebuilt into a BI workbook: data-entry sheet with automatic categorisation, pivot summaries and a KPI dashboard of revenue by service and day | Excel (lookups, pivot tables) |
+| [**Global Mart Sales Performance**](https://github.com/Love-Reen/global-mart-sales-analysis) | 5-page report on sales, products, regions and customers, with a decomposition tree, plus a Python audit that found three placeholder sales making up 56% of revenue | Power BI • DAX • Python |
 | [**Bloom & Glam Events Decor Analytics**](https://github.com/Love-Reen/deco-shop-analytics) | Interactive monthly P&L, product leaderboard and margin analysis for a decor shop (simulated data) | Python • HTML/JS |
-| [**Financial Insights Dashboard**](https://github.com/Love-Reen/Doreen-_Wathimu_-Financial_Dashboard) | Sales and profit by segment, country, product and month (2013–2014) | Excel • pivot tables |
+| [**Financial Insights Dashboard**](https://github.com/Love-Reen/Doreen-_Wathimu_-Financial_Dashboard) | $118.7M of sales by segment, country, product and month: the Enterprise segment loses money, and high discounts cut margin to 9% | Excel • pivot tables |
 
 #### 🔍 Exploratory analysis
 
 | Project | Highlights | Tools |
 |---|---|---|
-| [**Aviation Risk Assessment**](https://github.com/Love-Reen/Aviation_Risk_Assessment_Analysis) | NTSB aviation incident records used to recommend the lowest-risk aircraft for a new airline division | Python • pandas • Tableau |
+| [**Aviation Risk Assessment**](https://github.com/Love-Reen/Aviation_Risk_Assessment_Analysis) | 88,889 NTSB accidents used to guide a new airline division's purchases: bad weather (IMC) makes an accident **3.6× more likely to be fatal**, and landing is the most common but least deadly phase | Python • pandas • Tableau |
 | [**Car Sales Analysis**](https://github.com/Love-Reen/car-sales-analysis) | 157 models from 30 makers: what sells, and which brands hold their value best | Python • pandas • matplotlib |
 | [**IMDb Movie Analysis 2010–2023**](https://github.com/Love-Reen/Movie-Industry-Analysis-2010-2023) <br><sub>team project</sub> | Which genres, runtimes and strategies perform best with audiences | Python • pandas • seaborn |
 
