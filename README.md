@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  📍 Nairobi, Kenya &nbsp;•&nbsp; 🌍 Open to remote junior–mid <b>Data Analyst</b> roles worldwide
+  📍 United Kingdom &nbsp;•&nbsp; 🌍 Open to UK-based and remote junior–mid <b>Data Analyst</b> roles
 </p>
 
 ---
